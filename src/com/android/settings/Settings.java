@@ -123,7 +123,6 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
-    public static class FundamentalIntegrityActivity extends SettingsActivity { /* empty */ }
     /** Container for {@link FaceSettings} to use with a pre-defined task affinity. */
     public static class FaceSettingsInternalActivity extends SettingsActivity {
         /* empty */

@@ -248,9 +248,6 @@ import com.android.settings.wifi.p2p.WifiP2pSettings;
 import com.android.settings.wifi.savedaccesspoints2.SavedAccessPointsWifiSettings2;
 import com.android.settings.wifi.tether.WifiTetherSettings;
 
-import com.android.settings.fundamental.IntegritySpoofSettings;
-import com.android.settings.fundamental.IntegritySpoofTargetAppsSettings;
-
 public class SettingsGateway {
 
     /**
@@ -258,8 +255,6 @@ public class SettingsGateway {
      * security exception if the fragment it needs to display is not in this list.
      */
     public static final String[] ENTRY_FRAGMENTS = {
-        IntegritySpoofSettings.class.getName(),
-        IntegritySpoofTargetAppsSettings.class.getName(),
         ControlAutoSimPinManagementFragment.class.getName(),
         ProtectSimPrimaryScreenFragment.class.getName(),
         TopLevelBluetoothDashboardFragment.class.getName(),

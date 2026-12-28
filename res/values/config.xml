@@ -1128,10 +1128,6 @@
     <!-- Whether to enable the device state app functions. -->
     <bool name="config_device_state_app_functions_enabled">false</bool>
 
-    <!-- FundamentalOS: Play Integrity forge is enabled out of the box. Overlay to false to ship
-         it off by default. -->
-    <bool name="config_fundamentalIntegrityDefaultEnabled">true</bool>
-
     <!-- Whether to make the embedded page header fixed-size (non-collapsing) in two-pane split screen. -->
     <bool name="config_fixed_embedded_header_size">false</bool>
 
