@@ -1,5 +1,6 @@
 /*
  * Copyright (C) 2025 The Android Open Source Project
+ * Copyright (C) 2026 FundamentalOS
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -61,7 +62,7 @@ class SatelliteIconDrawable(private val context: Context) : Drawable() {
     private val textPaint =
         Paint(Paint.ANTI_ALIAS_FLAG).apply {
             textSize = context.resources.displayMetrics.density * TEXT_SIZE_SP
-            typeface = Typeface.create(FONT_FAMILY_GOOGLE_SANS_BOLD, Typeface.BOLD)
+            typeface = Typeface.create(FONT_FAMILY, Typeface.BOLD)
             textAlign = Paint.Align.LEFT
             color = ICON_COLOR_DEFAULT
         }
@@ -190,7 +191,7 @@ class SatelliteIconDrawable(private val context: Context) : Drawable() {
 
     companion object {
         private const val TAG = "SatelliteIconDrawable"
-        private const val FONT_FAMILY_GOOGLE_SANS_BOLD = "google-sans-bold"
+        private const val FONT_FAMILY = "sans-serif"
         // Dark blue color for text and icons
         @ColorInt private val ICON_COLOR_DEFAULT = 0xFF001324.toInt()
         // Light blue color for the background pill
