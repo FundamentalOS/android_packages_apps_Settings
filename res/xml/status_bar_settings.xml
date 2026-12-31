@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
      Copyright (C) 2026 The Android Open Source Project
+     Copyright (C) 2026 FundamentalOS
 
      Licensed under the Apache License, Version 2.0 (the "License");
      you may not use this file except in compliance with the License.
@@ -59,11 +60,13 @@
             android:summary="@string/vibrate_icon_summary_status_bar"
             settings:controller="com.android.settings.notification.VibrateStatusBarPreferenceController" />
 
-        <com.android.settingslib.RestrictedSwitchPreference
-            android:key="battery_percentage"
+        <com.android.settings.RestrictedListPreference
+            android:key="battery_percentage_style"
             android:title="@string/battery_percentage"
-            android:summary="@string/battery_percentage_summary_status_bar"
-            settings:controller="com.android.settings.display.BatteryPercentagePreferenceController" />
+            android:summary="%s"
+            android:entries="@array/battery_percentage_style_entries"
+            android:entryValues="@array/battery_percentage_style_values"
+            settings:controller="com.android.settings.display.BatteryPercentageStylePreferenceController" />
 
     </PreferenceCategory>
 

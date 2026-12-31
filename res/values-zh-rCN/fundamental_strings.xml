@@ -17,4 +17,8 @@
 <resources>
     <string name="adb_enable_root">Root 身份的调试</string>
     <string name="adb_enable_summary_root">允许以 root 身份运行 Android 调试</string>
+
+    <string name="battery_percentage_style_off">不显示</string>
+    <string name="battery_percentage_style_inside">电池内</string>
+    <string name="battery_percentage_style_after">右侧</string>
 </resources>

@@ -18,4 +18,11 @@
     <!-- Android debugging as root -->
     <string name="adb_enable_root">Rooted debugging</string>
     <string name="adb_enable_summary_root">Allow running Android debugging as root</string>
+
+    <!-- Battery percentage in the status bar: not shown -->
+    <string name="battery_percentage_style_off">Off</string>
+    <!-- Battery percentage in the status bar: drawn inside the battery icon -->
+    <string name="battery_percentage_style_inside">Inside the battery</string>
+    <!-- Battery percentage in the status bar: after the battery icon -->
+    <string name="battery_percentage_style_after">Next to the battery</string>
 </resources>
