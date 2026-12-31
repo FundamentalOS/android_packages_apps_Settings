@@ -25,4 +25,9 @@
     <string name="battery_percentage_style_inside">Inside the battery</string>
     <!-- Battery percentage in the status bar: after the battery icon -->
     <string name="battery_percentage_style_after">Next to the battery</string>
+
+    <!-- Title of the switch for the version of Wi-Fi in the icon of the status bar -->
+    <string name="wifi_version_icon_title">Wi\u2011Fi version</string>
+    <!-- Summary of the switch for the version of Wi-Fi in the icon of the status bar -->
+    <string name="wifi_version_icon_summary">Show the version of the connection in the Wi\u2011Fi icon, such as 6 or 7</string>
 </resources>

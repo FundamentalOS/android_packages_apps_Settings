@@ -21,4 +21,7 @@
     <string name="battery_percentage_style_off">不显示</string>
     <string name="battery_percentage_style_inside">电池内</string>
     <string name="battery_percentage_style_after">右侧</string>
+
+    <string name="wifi_version_icon_title">WLAN 版本</string>
+    <string name="wifi_version_icon_summary">在 WLAN 图标中显示连接的版本，例如 6 或 7</string>
 </resources>

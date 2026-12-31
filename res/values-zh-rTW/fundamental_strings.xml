@@ -18,4 +18,7 @@
     <string name="battery_percentage_style_off">不顯示</string>
     <string name="battery_percentage_style_inside">電池內</string>
     <string name="battery_percentage_style_after">右側</string>
+
+    <string name="wifi_version_icon_title">Wi\u2011Fi 版本</string>
+    <string name="wifi_version_icon_summary">在 Wi\u2011Fi 圖示中顯示連線的版本，例如 6 或 7</string>
 </resources>

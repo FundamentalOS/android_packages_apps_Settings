@@ -60,6 +60,12 @@
             android:summary="@string/vibrate_icon_summary_status_bar"
             settings:controller="com.android.settings.notification.VibrateStatusBarPreferenceController" />
 
+        <com.android.settingslib.RestrictedSwitchPreference
+            android:key="wifi_version_icon"
+            android:title="@string/wifi_version_icon_title"
+            android:summary="@string/wifi_version_icon_summary"
+            settings:controller="com.android.settings.display.WifiVersionStatusBarPreferenceController" />
+
         <com.android.settings.RestrictedListPreference
             android:key="battery_percentage_style"
             android:title="@string/battery_percentage"
