@@ -27,4 +27,17 @@
         <item>inside</item>
         <item>after</item>
     </string-array>
+
+    <!-- When the lock screen shows the battery percentage -->
+    <string-array name="lock_screen_battery_percent_entries">
+        <item>@string/lock_screen_battery_percent_never</item>
+        <item>@string/lock_screen_battery_percent_charging</item>
+        <item>@string/lock_screen_battery_percent_always</item>
+    </string-array>
+    <!-- The values of Settings.System.LOCK_SCREEN_BATTERY_PERCENT -->
+    <string-array name="lock_screen_battery_percent_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
 </resources>

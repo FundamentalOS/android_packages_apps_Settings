@@ -24,4 +24,9 @@
 
     <string name="wifi_version_icon_title">WLAN 版本</string>
     <string name="wifi_version_icon_summary">在 WLAN 图标中显示连接的版本，例如 6 或 7</string>
+
+    <string name="lock_screen_battery_percent">锁屏电量百分比</string>
+    <string name="lock_screen_battery_percent_never">不显示</string>
+    <string name="lock_screen_battery_percent_charging">充电时</string>
+    <string name="lock_screen_battery_percent_always">始终</string>
 </resources>

@@ -74,6 +74,14 @@
             android:entryValues="@array/battery_percentage_style_values"
             settings:controller="com.android.settings.display.BatteryPercentageStylePreferenceController" />
 
+        <com.android.settings.RestrictedListPreference
+            android:key="lock_screen_battery_percent"
+            android:title="@string/lock_screen_battery_percent"
+            android:summary="%s"
+            android:entries="@array/lock_screen_battery_percent_entries"
+            android:entryValues="@array/lock_screen_battery_percent_values"
+            settings:controller="com.android.settings.display.LockScreenBatteryPercentPreferenceController" />
+
     </PreferenceCategory>
 
     <PreferenceCategory

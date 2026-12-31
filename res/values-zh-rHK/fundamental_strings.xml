@@ -21,4 +21,9 @@
 
     <string name="wifi_version_icon_title">Wi\u2011Fi 版本</string>
     <string name="wifi_version_icon_summary">在 Wi\u2011Fi 圖示中顯示連線的版本，例如 6 或 7</string>
+
+    <string name="lock_screen_battery_percent">上鎖畫面電量百分比</string>
+    <string name="lock_screen_battery_percent_never">不顯示</string>
+    <string name="lock_screen_battery_percent_charging">充電時</string>
+    <string name="lock_screen_battery_percent_always">一律</string>
 </resources>

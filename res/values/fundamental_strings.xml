@@ -30,4 +30,10 @@
     <string name="wifi_version_icon_title">Wi\u2011Fi version</string>
     <!-- Summary of the switch for the version of Wi-Fi in the icon of the status bar -->
     <string name="wifi_version_icon_summary">Show the version of the connection in the Wi\u2011Fi icon, such as 6 or 7</string>
+
+    <!-- Title of the list that says when the lock screen shows the battery percentage -->
+    <string name="lock_screen_battery_percent">Battery percentage on lock screen</string>
+    <string name="lock_screen_battery_percent_never">Never</string>
+    <string name="lock_screen_battery_percent_charging">While charging</string>
+    <string name="lock_screen_battery_percent_always">Always</string>
 </resources>
